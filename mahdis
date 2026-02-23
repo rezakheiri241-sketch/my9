@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>برای مهدیس ❤️</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  text-align: center;
+  font-family: sans-serif;
+  color: white;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 60px;
+  font-size: 45px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #00f2fe; }
+  to { text-shadow: 0 0 25px #00f2fe; }
+}
+
+p {
+  font-size: 20px;
+  margin: 20px 40px;
+  line-height: 1.6;
+}
+
+input[type="password"] {
+  padding: 12px 20px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 30px;
+  text-align: center;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  background: white;
+  color: #0077c2;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+button:hover {
+  background: #b3e5fc;
+}
+
+.heart {
+  position: fixed;
+  top: -10px;
+  color: #00f2fe;
+  font-size: 25px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(100vh); }
+}
+
+#content { display:none; }
+</style>
+</head>
+
+<body>
+
+<h1>مهدیس ❤️</h1>
+<p>این سایت فقط برای تو ساخته شده 💙<br>لطفاً رمز را وارد کن تا ادامه بدی</p>
+
+<input type="password" id="pass" placeholder="رمز را وارد کن">
+<button onclick="checkPass()">ورود</button>
+
+<div id="content">
+<p>
+دوست دارم به اندازه تمام ستاره‌های آسمان که شب‌ها توی دل من می‌درخشند،  
+دوست دارم به اندازه تمام موج‌های دریا که آرامش را با خود می‌آورند،  
+دوست دارم به اندازه تمام لبخندهای تو که روزم را روشن می‌کند،  
+دوست دارم وقتی کنارم هستی، نفس‌هایم معنی پیدا می‌کنند،  
+دوست دارم با تو بودن یعنی زندگی واقعی، یعنی شادی، یعنی امنیت،  
+دوست دارم حتی وقتی از هم دوریم، حضور تو را در قلبم حس کنم،  
+دوست دارم برای تو این دنیا را زیباتر کنم و تو را خوشحال ببینم.
+</p>
+
+<button onclick="showLove()">اینجا بزن عشقم 💙</button>
+
+<p id="loveMessage" style="display:none; font-size:22px;">
+مهدیس جان، عاشقتم بیشتر از هر چیزی تو این دنیا 💖  
+با تو همه چیز قشنگ‌تره و قول بده همیشه کنارم بمونی
+</p>
+</div>
+
+<script>
+const password = "86921"; // رمز ورود جدید
+
+function checkPass() {
+  const input = document.getElementById("pass").value;
+  if(input === password){
+    document.getElementById("content").style.display = "block";
+    document.getElementById("pass").
